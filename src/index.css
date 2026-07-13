@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === 全局样式 === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* === Ant Design 组件微调 === */
+
+/* 表格行悬停 */
+.ant-table-row {
+  transition: background-color 0.2s ease;
+}
+
+/* 标签页选中项 */
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1677ff !important;
+  font-weight: 600;
+}
+
+/* 弹窗确认按钮 */
+.ant-popconfirm .ant-btn-dangerous {
+  box-shadow: none;
+}
+
+/* 数字输入框去掉加减按钮 */
+.ant-input-number-affix-wrapper .ant-input-number-handler-wrap {
+  display: none;
+}
+
+/* 统计页面月份选择器 */
+.ant-picker .ant-picker-input > input {
+  color: inherit;
+}
+
+/* === 滚动条美化 === */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #a0a0a0;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* === 卡片入场动画 === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ant-card {
+  animation: fadeInUp 0.3s ease-out;
+}
